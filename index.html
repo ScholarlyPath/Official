@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ScholarlyPath | CBSE Class 11 & 12 Learning Platform</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Segoe UI,Arial;
+background:#f4f7fb;
+color:#333;
+}
+
+/* HEADER */
+
+header{
+background:linear-gradient(90deg,#1e3c72,#2a5298);
+color:white;
+padding:35px;
+text-align:center;
+}
+
+header h1{
+font-size:42px;
+margin:0;
+}
+
+nav{
+background:#0f2027;
+padding:14px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:0 18px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#ffd700;
+}
+
+/* HERO */
+
+.hero{
+height:450px;
+background-image:url("https://images.unsplash.com/photo-1523240795612-9a054b0db644");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.hero h2{
+font-size:48px;
+background:rgba(0,0,0,0.6);
+padding:20px;
+border-radius:10px;
+}
+
+/* CONTAINER */
+
+.container{
+width:85%;
+margin:auto;
+padding:40px 0;
+}
+
+/* SECTION */
+
+.section{
+background:white;
+padding:35px;
+margin-bottom:35px;
+border-radius:10px;
+box-shadow:0 6px 12px rgba(0,0,0,0.08);
+}
+
+/* GRID */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+/* CARD */
+
+.card{
+background:#eef2ff;
+padding:20px;
+border-radius:10px;
+text-align:center;
+}
+
+.card img{
+width:100%;
+height:160px;
+object-fit:cover;
+border-radius:6px;
+margin-bottom:10px;
+}
+
+/* BUTTON */
+
+.btn{
+display:inline-block;
+background:#2a5298;
+color:white;
+padding:10px 18px;
+border-radius:6px;
+text-decoration:none;
+margin-top:10px;
+}
+
+.btn:hover{
+background:#1e3c72;
+}
+
+/* SIGNUP */
+
+.signup{
+background:#eaf2ff;
+}
+
+input, select{
+width:100%;
+padding:10px;
+margin:8px 0;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+button{
+background:#27ae60;
+color:white;
+border:none;
+padding:12px;
+border-radius:6px;
+cursor:pointer;
+font-size:16px;
+}
+
+button:hover{
+background:#219150;
+}
+
+/* NOTICE */
+
+.notice{
+text-align:center;
+background:#fff3cd;
+border:2px solid #ffd700;
+}
+
+.notice h1{
+font-size:38px;
+color:#c0392b;
+}
+
+/* TESTIMONIAL */
+
+.testimonial{
+background:#f1f4ff;
+padding:20px;
+border-radius:10px;
+}
+
+/* FOOTER */
+
+footer{
+background:#0f2027;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>ScholarlyPath</h1>
+<p>Comprehensive Learning Platform for CBSE Class 11 & 12 Students</p>
+
+</header>
+
+<nav>
+
+<a href="#about">About</a>
+<a href="#signup">Sign Up</a>
+<a href="#subjects">Subjects</a>
+<a href="#syllabus">Syllabus</a>
+<a href="#resources">Resources</a>
+<a href="#faq">FAQ</a>
+
+</nav>
+
+<section class="hero">
+<h2>Master Your Board Exams with ScholarlyPath</h2>
+</section>
+
+<div class="container">
+
+<!-- ABOUT -->
+
+<div class="section" id="about">
+
+<h2>About ScholarlyPath</h2>
+
+<p>
+
+ScholarlyPath is an educational platform designed to help students studying in CBSE Class 11 and Class 12 achieve academic excellence. The platform brings together curated study materials, concept explanations, exam preparation guides, and access to the official CBSE curriculum.
+
+</p>
+
+<p>
+
+Students preparing for board examinations often require structured resources and clear explanations. ScholarlyPath aims to simplify learning by organizing high-quality educational materials and linking students to trusted study resources.
+
+</p>
+
+</div>
+
+
+<!-- SIGNUP -->
+
+<div class="section signup" id="signup">
+
+<h2>Sign Up – FREE Till June 🎉</h2>
+
+<p>Join ScholarlyPath today and unlock exclusive learning resources.</p>
+
+<form action="https://formspree.io/f/xdawdyyz" method="POST">
+
+<label>Full Name</label>
+<input type="text" name="name" required>
+
+<label>Email</label>
+<input type="email" name="email" required>
+
+<label>Password</label>
+<input type="Text" name="Password" required>
+
+<label>Class</label>
+<select name="class">
+
+<option>Class 11</option>
+<option>Class 12</option>
+
+</select>
+
+<label>Stream</label>
+<select name="stream">
+
+<option>Science</option>
+<option>Commerce</option>
+<option>Humanities</option>
+
+</select>
+
+<button type="submit">Create Free Account</button>
+
+</form>
+
+</div>
+
+
+<!-- PREMIUM NOTICE -->
+
+<div class="section notice">
+
+<h1>
+⚠ REGISTER TO UNLOCK FULL STUDY MATERIAL ⚠
+</h1>
+
+<h2>
+Detailed Chapter Notes, Practice Questions, Mock Tests, and Exam Guides
+are available only for registered users.
+</h2>
+
+<p>
+
+Students who create a ScholarlyPath account receive access to curated study materials, chapter-wise explanations, exam strategies, and preparation resources designed specifically for CBSE board exams.
+
+</p>
+
+<a class="btn" href="#signup">Register Now</a>
+
+</div>
+
+
+<!-- SUBJECTS -->
+
+<div class="section" id="subjects">
+
+<h2>Subjects Covered</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d">
+
+<h3>Physics</h3>
+
+<p>Concept explanations, derivations, numerical problems, and exam-focused preparation guides.</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1607988795691-3d0147b43231">
+
+<h3>Chemistry</h3>
+
+<p>Organic, inorganic, and physical chemistry notes with simplified explanations.</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1509228468518-180dd4864904">
+
+<h3>Mathematics</h3>
+
+<p>Step-by-step problem solving, formulas, and exam strategies.</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1530026186672-2cd00ffc50fe">
+
+<h3>Biology</h3>
+
+<p>Diagrams, concept explanations, and quick revision notes.</p>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- SYLLABUS -->
+
+<div class="section" id="syllabus">
+
+<h2>Official CBSE Syllabus</h2>
+
+<p>
+
+Students can access the latest curriculum published by the Central Board of Secondary Education.
+
+</p>
+
+<a class="btn"
+href="https://cbseacademic.nic.in/curriculum_2025.html"
+target="_blank">
+
+View Official CBSE Syllabus
+
+</a>
+
+</div>
+
+
+<!-- RESOURCES -->
+
+<div class="section" id="resources">
+
+<h2>External Study Resources</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353">
+
+<h3>Chapter Notes</h3>
+
+<a class="btn" href="https://www.vedantu.com/cbse" target="_blank">
+Open Notes
+</a>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173">
+
+<h3>Previous Year Papers</h3>
+
+<a class="btn"
+href="https://www.cbse.gov.in/cbsenew/question-paper.html"
+target="_blank">
+
+View PYQs
+
+</a>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8">
+
+<h3>Concept Guides</h3>
+
+<a class="btn"
+href="https://byjus.com/cbse/"
+target="_blank">
+
+Learn Concepts
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- TESTIMONIALS -->
+
+<div class="section">
+
+<h2>Student Testimonials</h2>
+
+<div class="grid">
+
+<div class="testimonial">
+
+<p>"ScholarlyPath helped me organize my preparation and find useful study materials for board exams."</p>
+
+<b>– CBSE Student</b>
+
+</div>
+
+<div class="testimonial">
+
+<p>"The curated resources and syllabus guides made exam preparation much easier."</p>
+
+<b>– Class 12 Student</b>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- FAQ -->
+
+<div class="section" id="faq">
+
+<h2>Frequently Asked Questions</h2>
+
+<p><b>Is ScholarlyPath free?</b></p>
+<p>Yes. Students can create a free account to access additional study resources.</p>
+
+<p><b>Which classes are supported?</b></p>
+<p>The platform focuses on CBSE Class 11 and Class 12 students.</p>
+
+<p><b>Do you provide the official syllabus?</b></p>
+<p>Yes. Students can access the latest syllabus published by CBSE.</p>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>© 2026 ScholarlyPath | Educational Platform for CBSE Students</p>
+
+</footer>
+
+</body>
+</html>
